@@ -2550,7 +2550,7 @@ As of the last commit, there are **651** papers, **19** surveys and position pap
   * Code: -
 
 * [ReLearn: Unlearning via Learning for Large Language Models](https://arxiv.org/abs/2502.11190)
-  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/zjunlp/unlearn) ⭐ 49 | 🐛 0 | 🌐 Python | 📅 2025-09-18
+  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/zjunlp/unlearn) ⭐ 50 | 🐛 0 | 🌐 Python | 📅 2025-09-18
   * Author(s): Haoming Xu, Ningyuan Zhao, Liming Yang, Sendong Zhao, Shumin Deng, Mengru Wang, Bryan Hooi, Nay Oo, Huajun Chen, Ningyu Zhang
   * Date: 2025-02
   * Venue: -
@@ -2849,7 +2849,7 @@ As of the last commit, there are **651** papers, **19** surveys and position pap
   * Venue: NeurIPS 2024 Safe Generative AI Workshop
   * Code: -
 * [Benchmarking Vision Language Model Unlearning via Fictitious Facial Identity Dataset](https://arxiv.org/abs/2411.03554)
-  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/SaFoLab-WISC/FIUBench) ⭐ 27 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2025-04-06
+  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/SaFoLab-WISC/FIUBench) ⭐ 26 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2025-04-06
   * Author(s): Yingzi Ma, Jiongxiao Wang, Fei Wang, Siyuan Ma, Jiazhao Li, Xiujun Li, Furong Huang, Lichao Sun, Bo Li, Yejin Choi, Muhao Chen, Chaowei Xiao
   * Date: 2024-11
   * Venue: -
@@ -3512,7 +3512,7 @@ As of the last commit, there are **651** papers, **19** surveys and position pap
   * Venue: -
   * Code: -
 * [LEACE: Perfect linear concept erasure in closed form](https://arxiv.org/abs/2306.03819)
-  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/EleutherAI/concept-erasure) ⭐ 274 | 🐛 5 | 🌐 Python | 📅 2025-01-27
+  * Code: [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/EleutherAI/concept-erasure) ⭐ 275 | 🐛 5 | 🌐 Python | 📅 2025-01-27
   * Author(s): Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, Stella Biderman
   * Date: 2023-06
   * Venue: NeurIPS 2023
@@ -3734,4 +3734,4 @@ If you find this repository useful, please consider citing it:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

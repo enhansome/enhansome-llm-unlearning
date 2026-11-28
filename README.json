@@ -1570,7 +1570,7 @@
                     "open_issues": 0,
                     "owner": "zjunlp",
                     "repo": "unlearn",
-                    "stars": 49,
+                    "stars": 50,
                     "topics": [
                       "artificial-intelligence",
                       "copyright",
@@ -1812,7 +1812,7 @@
                     "open_issues": 7,
                     "owner": "SaFo-Lab",
                     "repo": "FIUBench",
-                    "stars": 27,
+                    "stars": 26,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:43:12.438Z"
@@ -3380,7 +3380,7 @@
                     "open_issues": 5,
                     "owner": "EleutherAI",
                     "repo": "concept-erasure",
-                    "stars": 274,
+                    "stars": 275,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:43:12.438Z"
@@ -3730,7 +3730,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:59:30.928Z",
+    "last_updated": "2026-11-28T21:54:15.647Z",
     "original_repository_info": {
       "archived": false,
       "description": "A resource repository for machine unlearning in large language models",
