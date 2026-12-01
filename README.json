@@ -166,7 +166,7 @@
                     "open_issues": 0,
                     "owner": "smsnobin77",
                     "repo": "Awesome-Multimodal-Unlearning",
-                    "stars": 13,
+                    "stars": 14,
                     "topics": [
                       "ai-safety",
                       "diffusion-models",
@@ -3598,7 +3598,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T13:37:37Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "locuslab",
                 "repo": "open-unlearning",
                 "stars": 631,
@@ -3627,7 +3627,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T13:37:37Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "locuslab",
             "repo": "open-unlearning",
             "stars": 631,
@@ -3664,7 +3664,7 @@
                 "id": 954931404,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T05:23:23Z",
+                "last_commit": "2026-12-01T02:13:37Z",
                 "open_issues": 9,
                 "owner": "LeonardoSanBenitez",
                 "repo": "vision-unlearning",
@@ -3681,7 +3681,7 @@
             "id": 954931404,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-24T05:23:23Z",
+            "last_commit": "2026-12-01T02:13:37Z",
             "open_issues": 9,
             "owner": "LeonardoSanBenitez",
             "repo": "vision-unlearning",
@@ -3730,7 +3730,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:56:32.997Z",
+    "last_updated": "2026-12-01T05:12:08.447Z",
     "original_repository_info": {
       "archived": false,
       "description": "A resource repository for machine unlearning in large language models",
